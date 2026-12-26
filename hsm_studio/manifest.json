@@ -1,0 +1,9 @@
+{
+  "name": "HSM Studio",
+  "short_name": "HSM Studio",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#1b1d20",
+  "theme_color": "#1b1d20",
+  "description": "Interactive Blender-style hierarchical statechart viewer and SVG/PNG exporter."
+}
