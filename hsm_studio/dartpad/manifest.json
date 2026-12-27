@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "dartVersion": "3.14.5",
+  "dartRevision": "5c0d316d3a95d591473122071ac829c1b04b2d23",
+  "workerProtocolMajor": 1,
+  "workerProtocolMinor": 0,
+  "modes": [
+    "console"
+  ],
+  "sourceUrl": "https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.5/dartpad/dartpad.zip",
+  "archiveSha256": "e82b1461daf9e130fce97c0f07b52a9ba98f355289dfa651b69b7bbc24b58a41",
+  "includeDevtools": false,
+  "includeSourcemaps": false,
+  "files": {
+    "dart_sdk.js": {
+      "bytes": 10255930,
+      "sha256": "db9fcf308cd19852a44c1a40daf3978ff28c396088934c35b70bb7a57965ee7c"
+    },
+    "devtools.html": {
+      "bytes": 609,
+      "sha256": "8621ba41ac207a4c65d5c7dfe0c40a1d0f1d5373c9a41e3d0bd77e67aa5cba2d"
+    },
+    "sandbox.js": {
+      "bytes": 20297,
+      "sha256": "4597a7d53d45235e36982fb385998d5a71d6abd09f0b24040a76919c8a624451"
+    },
+    "sandbox_runtime.js": {
+      "bytes": 255573,
+      "sha256": "805095f4c6ef2ffaab2b04ecaf25a3ed4f206d7bb40b6d3608aa7c4db6f8e26c"
+    },
+    "sdk.tar": {
+      "bytes": 8898560,
+      "sha256": "5d4570cd699e54c666c886f25d75ded2780f0f6811dec5e1e15cb3758418aca6"
+    },
+    "version.json": {
+      "bytes": 200,
+      "sha256": "54803e5bf7a904fde241dbd394ba4f25cb0ca566e6025d6075516434dc4b80fe"
+    },
+    "worker.js": {
+      "bytes": 21747,
+      "sha256": "84d633a69e12f96cb61a46aac4f95e664cd9d779875665795ab701e80892dd21"
+    },
+    "worker.wasm": {
+      "bytes": 9759071,
+      "sha256": "cb4e1b7821a00bdc48eeda8d96bf2f560e7dbfcc7b51ec35e7f63a48902ccf85"
+    }
+  }
+}
