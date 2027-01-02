@@ -1,0 +1,35 @@
+{
+    "name": "flutter_slug 4-Step Codelab",
+    "short_name": "Slug Codelab",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0C1018",
+    "theme_color": "#0C1018",
+    "description": "4-step interactive flutter_slug codelab: autoRetained text, kinetic cascade, wave ligatures, and stenciled 3D page curl.",
+    "orientation": "landscape-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

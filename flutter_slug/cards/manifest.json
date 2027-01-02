@@ -1,0 +1,35 @@
+{
+    "name": "Card Hand — flutter_slug",
+    "short_name": "Card Hand",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0E1A16",
+    "theme_color": "#0E1A16",
+    "description": "Fanned 3D Balatro-style opaque card hand demonstrating 255-layer monotonic hardware stencil occlusion in flutter_slug.",
+    "orientation": "landscape-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

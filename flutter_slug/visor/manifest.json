@@ -1,0 +1,35 @@
+{
+    "name": "Visor HUD — flutter_slug",
+    "short_name": "Visor HUD",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#070B14",
+    "theme_color": "#070B14",
+    "description": "Pre-warmed curved helmet-visor HUD and core_bus floating damage swarm powered by flutter_slug.",
+    "orientation": "landscape-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
